@@ -1,7 +1,7 @@
 {
-  "name": "Glass Chess",
-  "short_name": "Glass Chess",
-  "description": "Chess with friends, random rated opponents and bots – with video, chat and game review.",
+  "name": "Glass Ludo",
+  "short_name": "Glass Ludo",
+  "description": "Ludo with friends online and bots – with video and chat.",
   "id": "./",
   "start_url": "./",
   "scope": "./",

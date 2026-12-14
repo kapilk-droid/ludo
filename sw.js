@@ -1,7 +1,7 @@
-/* Glass Chess offline helper.
+/* Glass Ludo offline helper.
    Online: always loads the newest game from the website (so updates arrive automatically).
-   Offline: uses the last saved copy, so practice and bots still work. */
-const CACHE = "glass-chess-v1";
+   Offline: uses the last saved copy, so bots and pass & play still work. */
+const CACHE = "glass-ludo-v1";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
